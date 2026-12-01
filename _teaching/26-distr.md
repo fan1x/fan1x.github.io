@@ -46,9 +46,9 @@ Latest slides for lectures:
 | :x:     | ~~10.11.~~ | **Rector's Day** | --              |
 | :x:     | ~~17.11.~~ | **Holiday**: Mezinárodní den studentstva | -- |
 | **06**  | 24.11.     | Delivery protocols: Vector clocks, matrix clocks, total order, flooding, ack-algorithms, Trans | PDS-main:82-95 |
-| **07**  | 01.12.     | ??? Delivery protocols: Virtual synchrony, Transis, Vsync | PDS-main: 93-??? |
-| **08**  | 08.12.     | ??? Global State and consensus, Paxos, RAFT        | PDS-main: 110-               |
-| **09**  | 15.12.     | ???       |                |
+| **07**  | 01.12.     | Delivery protocols: Virtual synchrony, Transis, Vsync/ISIS; Global state: DS Algorithm, Consistent Cut, Diffusing detection | PDS-main: 93-121 |
+| **08**  | 08.12.     | Global State and consensus: Marker Algorithm, Paxos, RAFT | PDS-main: 121-???               |
+| **09**  | 15.12.     | ???        |                |
 | **10**  | 05.01.     | ???        |                |
 {: #pds-schedule}
 
