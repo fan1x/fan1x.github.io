@@ -101,3 +101,9 @@ Most topics in the syllabus are covered in Distributed Systems by Van Steen. The
 | **Distributed data structures** | **CRDT** | 237-270 | [wiki](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type) |
 
 
+- [1_Storage.sol](../data/2025-26/pds/1_Storage.sol)
+- [2_Owner.sol](../data/2025-26/pds/2_Owner.sol)
+- [3_Ballot.sol](../data/2025-26/pds/3_Ballot.sol)
+
+
+
