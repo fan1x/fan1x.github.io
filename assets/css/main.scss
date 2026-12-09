@@ -42,87 +42,32 @@
     "vendor/font-awesome/brands"
 ;
 
-/* Default (light mode) */
-#pds-schedule tbody tr:nth-child(11) {
-  background-color: #fff3bf;   /* light amber (high visibility on white) */
-  border-top: 1px solid #e0c24f;
-  border-bottom: 1px solid #e0c24f;
-}
-
-/* Dark mode adjustment */
-@media (prefers-color-scheme: dark) {
-  #pds-schedule tbody tr:nth-child(11) {
-    background-color: #4a3f19; /* deep amber-brown; high contrast on dark */
-    border-top: 1px solid #a88f2a;
-    border-bottom: 1px solid #a88f2a;
-  }
-
-  /* If your theme has zebra striping, ensure readability */
-  #pds-schedule tbody tr:nth-child(11) td {
-    color: #fff; /* enforce light text on the dark highlight */
-  }
-}
-
 /*
- * CPP
+ * Highlighted rows in schedule tables (the current week).
+ * Edit ONLY this map: table id -> row number, or a list of rows, e.g. (5, 6).
  */
+$highlighted-rows: (
+  "pds-schedule": 11,
+  "cpp-labs":     11,
+  "pocsys-labs":  (5, 6)
+);
 
-/* Default (light mode) */
-#cpp-labs tbody tr:nth-child(11) {
-  background-color: #fff3bf;   /* light amber (high visibility on white) */
-  border-top: 1px solid #e0c24f;
-  border-bottom: 1px solid #e0c24f;
-}
+@each $table, $rows in $highlighted-rows {
+  @each $row in $rows {
+    ##{$table} tbody tr:nth-child(#{$row}) {
+      background-color: #fff3bf;   /* light amber (high visibility on white) */
+      border-top: 1px solid #e0c24f;
+      border-bottom: 1px solid #e0c24f;
 
-/* Dark mode adjustment */
-@media (prefers-color-scheme: dark) {
-  #cpp-labs tbody tr:nth-child(11) {
-    background-color: #4a3f19; /* deep amber-brown; high contrast on dark */
-    border-top: 1px solid #a88f2a;
-    border-bottom: 1px solid #a88f2a;
-  }
+      @media (prefers-color-scheme: dark) {
+        background-color: #4a3f19; /* deep amber-brown; high contrast on dark */
+        border-top-color: #a88f2a;
+        border-bottom-color: #a88f2a;
 
-  /* If your theme has zebra striping, ensure readability */
-  #cpp-labs tbody tr:nth-child(11) td {
-    color: #fff; /* enforce light text on the dark highlight */
-  }
-}
-
-/*
-* Pocsys
-*/ 
-
-/* Default (light mode) */
-#pocsys-labs tbody tr:nth-child(6) {
-  background-color: #fff3bf;   /* light amber (high visibility on white) */
-  border-top: 1px solid #e0c24f;
-  border-bottom: 1px solid #e0c24f;
-}
-#pocsys-labs tbody tr:nth-child(5) {
-  background-color: #fff3bf;   /* light amber (high visibility on white) */
-  border-top: 1px solid #e0c24f;
-  border-bottom: 1px solid #e0c24f;
-}
-
-/* Dark mode adjustment */
-@media (prefers-color-scheme: dark) {
-  #pocsys-labs tbody tr:nth-child(6) {
-    background-color: #4a3f19; /* deep amber-brown; high contrast on dark */
-    border-top: 1px solid #a88f2a;
-    border-bottom: 1px solid #a88f2a;
-  }
-
-  #pocsys-labs tbody tr:nth-child(5) {
-    background-color: #4a3f19; /* deep amber-brown; high contrast on dark */
-    border-top: 1px solid #a88f2a;
-    border-bottom: 1px solid #a88f2a;
-  }
-
-  /* If your theme has zebra striping, ensure readability */
-  #pocsys-labs tbody tr:nth-child(6) td {
-    color: #fff; /* enforce light text on the dark highlight */
-  }
-  #pocsys-labs tbody tr:nth-child(5) td {
-    color: #fff; /* enforce light text on the dark highlight */
+        td {
+          color: #fff;             /* enforce light text on the dark highlight */
+        }
+      }
+    }
   }
 }
