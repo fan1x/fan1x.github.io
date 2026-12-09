@@ -49,7 +49,8 @@ Latest slides for lectures:
 | **07**  | 01.12.     | Delivery protocols: Virtual synchrony, Transis, Vsync/ISIS; Global state: DS Algorithm, Consistent Cut, Diffusing detection | PDS-main: 93-121 |
 | **08**  | 08.12.     | Global State and consensus: Marker Algorithm, Paxos, RAFT | PDS-main: 121-187 |
 | **09**  | 15.12.     | Distributed Shared Memory: 186-???        | PDS-main: 186-??? |
-| **10**  | 05.01.     | ???        |                |
+| **10**  | 05.01.     | Bitcoin+Blockchain |                |
+| :warning: **11**  | 06.01. 12:20 - 13:50     | CRDTs |                |
 {: #pds-schedule}
 
 ---
@@ -100,10 +101,6 @@ Most topics in the syllabus are covered in Distributed Systems by Van Steen. The
 | **Blockchain** | **transactions, UTXO, signatures, mining, consensus, payment channels, lightning network** | pds-btc: full | |
 | **Distributed data structures** | **CRDT** | 237-270 | [wiki](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type) |
 
-
-- [1_Storage.sol](../data/2025-26/pds/1_Storage.sol)
-- [2_Owner.sol](../data/2025-26/pds/2_Owner.sol)
-- [3_Ballot.sol](../data/2025-26/pds/3_Ballot.sol)
 
 
 
