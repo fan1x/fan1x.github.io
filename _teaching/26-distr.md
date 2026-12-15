@@ -48,9 +48,9 @@ Latest slides for lectures:
 | **06**  | 24.11.     | Delivery protocols: Vector clocks, matrix clocks, total order, flooding, ack-algorithms, Trans | PDS-main:82-95 |
 | **07**  | 01.12.     | Delivery protocols: Virtual synchrony, Transis, Vsync/ISIS; Global state: DS Algorithm, Consistent Cut, Diffusing detection | PDS-main: 93-121 |
 | **08**  | 08.12.     | Global State and consensus: Marker Algorithm, Paxos, RAFT | PDS-main: 121-187 |
-| **09**  | 15.12.     | Distributed Shared Memory: 186-???        | PDS-main: 186-??? |
-| **10**  | 05.01.     | Bitcoin+Blockchain |                |
-| :warning: **11**  | 06.01. 12:20 - 13:50     | CRDTs |                |
+| **09**  | 15.12.     | Distributed Shared Memory: 186-216        | PDS-main: 186-216 |
+| **10**  | 05.01.     | Distributed Resource Management, Bitcoin+Blockchain | PDS-main: 217-226, PDS-btc:1-??? |
+| :warning: **11**  | **06.01. 12:20 - 13:50 in S4**     | CRDTs |                |
 {: #pds-schedule}
 
 ---
