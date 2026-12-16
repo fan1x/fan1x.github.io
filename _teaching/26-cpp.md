@@ -46,8 +46,8 @@ Latest slides: [pdf](https://cunicz-my.sharepoint.com/:b:/g/personal/46734522_cu
 | **07** | 18.11. | Pointers, memory management | [Feedback (by 25.11.)](https://forms.cloud.microsoft/pages/responsepage.aspx?id=2naS4DT5hkC_CIgWogQUoszXmvTS_PBLoqVAiTrVNe1UMUM1Q0dUMFdWV1lQTUs3QUdYQVZYMUtYUS4u&route=shorturl), [Linked List](https://gitlab.mff.cuni.cz/-/snippets/76) | [HW06: Personal linked-list and vector (deadline 04.12.)](https://gitlab.mff.cuni.cz/teaching/nprg041/2026-27/faltin/shared/-/blob/master/homeworks/hw06/README.md) |
 | **08** | 25.11. | Templates, concepts (intro) | [Templates](https://gitlab.mff.cuni.cz/-/snippets/77) | [HW07: Templated Matrix (deadline 11.12.)](https://gitlab.mff.cuni.cz/teaching/nprg041/2026-27/faltin/shared/-/blob/master/homeworks/hw07/README.md) |
 | **09** | 02.12. | `std::variant`, inheritance, polymorphism | [Variant](https://gitlab.mff.cuni.cz/-/snippets/78) | [HW08: Polymorphic vector (deadline 18.12.)](https://gitlab.mff.cuni.cz/teaching/nprg041/2026-27/faltin/shared/-/blob/master/homeworks/hw08/README.md) | 
-| **10** | 09.12. | `fstream`, I/O with files, filesystem | [Dungeon Explorer](https://gitlab.mff.cuni.cz/-/snippets/86) | [HW09: ??? (deadline 01.01.)]() | 
-| **11** | 16.12. |       |       | [HW10: ??? (deadline 08.01.)]() |
+| **10** | 09.12. | `fstream`, I/O with files, filesystem | [Dungeon Explorer](https://gitlab.mff.cuni.cz/-/snippets/86) | [HW09: Persistent Registry (deadline 01.01.)](https://gitlab.mff.cuni.cz/teaching/nprg041/2026-27/faltin/shared/-/blob/master/homeworks/hw09/README.md) | 
+| **11** | 16.12. | exceptions, RAII | [Exceptions](https://gitlab.mff.cuni.cz/teaching/nprg041/2026-27/faltin/shared/-/snippets/88) | [HW10: ??? (deadline 08.01.)]() |
 | **12** | 06.01  |       |       | -- |
 {: #cpp-labs}
 
